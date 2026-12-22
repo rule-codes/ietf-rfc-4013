@@ -23,6 +23,12 @@ extension `IETF.RFC.4013 Tests`.Test.Unit {
     }
 
     @Test
+    func `strings that prepare to the same bytes are one element of a set`() throws {
+        let prepared: Set = [try IETF.RFC.`4013`.Prepared("I\u{00AD}X"), try IETF.RFC.`4013`.Prepared("\u{2168}")]
+        #expect(prepared == [try IETF.RFC.`4013`.Prepared("IX")])
+    }
+
+    @Test
     func `a non-ASCII space becomes SPACE`() throws {
         #expect(try IETF.RFC.`4013`.Prepared("a\u{00A0}b").value == "a b")
     }

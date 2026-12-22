@@ -2,7 +2,7 @@ public import IETF_RFC_3454
 
 extension IETF.RFC.`4013` {
 
-    @frozen public struct Prepared: Sendable, Hashable {
+    @frozen public struct Prepared: Hashable {
 
         public let value: String
 
