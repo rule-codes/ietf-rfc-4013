@@ -3,7 +3,7 @@ public import IETF_RFC_3454
 
 extension IETF.RFC {
 
-    @frozen public enum `4013` {}
+    public enum `4013` {}
 }
 
 extension IETF.RFC.`4013` {
