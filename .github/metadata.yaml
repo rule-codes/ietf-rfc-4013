@@ -1,2 +1,0 @@
-description: Use this package when you prepare a user name or password with SASLprep (RFC 4013), as SCRAM and other SASL mechanisms require.
-class: standard
